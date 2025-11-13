@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Primary Brand Colors -->
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="primary_light">#BBDEFB</color>
+    <color name="primary_variant">#1565C0</color>
+    
+    <!-- Secondary/Accent Colors -->
+    <color name="secondary">#03DAC6</color>
+    <color name="secondary_dark">#018786</color>
+    <color name="secondary_light">#80E8DE</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="background_secondary">#F4F4F9</color>
+    <color name="background_tertiary">#F9FAFB</color>
+    <color name="surface">#FFFFFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#222222</color>
+    <color name="text_secondary">#666666</color>
+    <color name="text_tertiary">#888888</color>
+    <color name="text_hint">#AAAAAA</color>
+    <color name="text_disabled">#CCCCCC</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="success_light">#81C784</color>
+    <color name="error">#FF5252</color>
+    <color name="error_light">#FF8A80</color>
+    <color name="warning">#FFC107</color>
+    <color name="warning_light">#FFD54F</color>
+    <color name="info">#2196F3</color>
+    
+    <!-- Booking Status Colors -->
+    <color name="status_pending">#FFC107</color>
+    <color name="status_accepted">#2196F3</color>
+    <color name="status_in_progress">#FF9800</color>
+    <color name="status_completed">#4CAF50</color>
+    <color name="status_cancelled">#F44336</color>
+    
+    <!-- Card & Component Colors -->
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_border">#E0E0E0</color>
+    <color name="divider">#E0E0E0</color>
+    <color name="ripple">#1A000000</color>
+    
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#2196F3</color>
+    <color name="gradient_end">#1565C0</color>
+    
+    <!-- Shadow & Overlay -->
+    <color name="shadow">#1A000000</color>
+    <color name="overlay">#80000000</color>
+    <color name="scrim">#99000000</color>
+    
+    <!-- Service Type Colors -->
+    <color name="service_computer">#2196F3</color>
+    <color name="service_mobile">#9C27B0</color>
+    <color name="service_electrical">#FF9800</color>
+</resources>

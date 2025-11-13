@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="cardBookings" type="id" />
+    <item name="cardTechnicians" type="id" />
+    <item name="cardProfile" type="id" />
+    <item name="cardServices" type="id" />
+    <item name="dashboardTitle" type="id" />
+    <item name="userGreeting" type="id" />
+    <item name="dashboardGrid" type="id" />
+</resources>

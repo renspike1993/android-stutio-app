@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">KuyaTechFix</string>
+    <string name="welcome_back">Welcome back!</string>
+    <string name="logout">Logout</string>
+    <string name="map_preview">Map Preview</string>
+    <string name="view_bookings">View Bookings</string>
+    <string name="our_technicians">Our Technicians</string>
+    <string name="view_and_manage">View and manage nearby experts</string>
+    <string name="services">Services</string>
+</resources>

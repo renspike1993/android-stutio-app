@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "245899724701",
+    "project_id": "kuyatechfix",
+    "storage_bucket": "kuyatechfix.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:245899724701:android:dfb8988211e98a86339174",
+        "android_client_info": {
+          "package_name": "com.example.kuyatechfix"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI5InzH5QNGwRuZbi-w-xYuXTDANTrsfQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
